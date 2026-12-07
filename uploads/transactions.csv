@@ -1,0 +1,5 @@
+idempotency_key,type,sender_user_id,receiver_user_id,amount,description
+import-001,DEPOSIT,,1,500.00,Initial bulk deposit
+import-002,TRANSFER,1,2,100.00,Wallet transfer
+import-003,WITHDRAW,2,,50.00,Cash withdrawal
+import-004,TRANSFER,2,1,25.00,Refund

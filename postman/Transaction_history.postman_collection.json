@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "dadf59b0-9a89-4fde-981c-ef8f1352bc26",
+    "name": "Transaction_history",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56847403",
+    "_collection_link": "https://go.postman.co/collection/56847403-dadf59b0-9a89-4fde-981c-ef8f1352bc26?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "transactions",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0s8x}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/wallet/transactions",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "wallet",
+            "transactions"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_0s8x",
+      "secret": true
+    }
+  ]
+}

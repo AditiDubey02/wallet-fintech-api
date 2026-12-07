@@ -1,0 +1,54 @@
+{
+  "info": {
+    "_postman_id": "c74d81f8-4e94-4b21-90ab-3efc6029520e",
+    "name": "csv_imports",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56847403",
+    "_collection_link": "https://go.postman.co/collection/56847403-c74d81f8-4e94-4b21-90ab-3efc6029520e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJhZGl0aUBnbWFpbC5jb20iLCJyb2xlIjoiQURNSU4iLCJpYXQiOjE3OTY2NTg3MDIsImV4cCI6MTc5NjY2MjMwMn0.yQ2qVn_bmKZWoivT6_W_vU-7MTEr7k5Ai1_lrlOBB9c",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": [
+                "/Users/aditidubey/Desktop/wallet-fintech-api/uploads/transactions.csv"
+              ]
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/admin/import-transactions",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "admin",
+            "import-transactions"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

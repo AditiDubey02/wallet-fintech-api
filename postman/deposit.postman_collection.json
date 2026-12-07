@@ -1,0 +1,66 @@
+{
+  "info": {
+    "_postman_id": "a45f5699-b977-414c-ad85-69f40e58865b",
+    "name": "deposit",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56847403",
+    "_collection_link": "https://go.postman.co/collection/56847403-a45f5699-b977-414c-ad85-69f40e58865b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "deposit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_05rz}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Idempotency-Key",
+            "value": "b925ae4b-f077-4979-b388-e605955f3291"
+          },
+          {
+            "key": "",
+            "value": ""
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"amount\": \"1000.00\",\n    \"description\": \"Initial deposit\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/wallet/deposit",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "wallet",
+            "deposit"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_05rz",
+      "secret": true
+    }
+  ]
+}
